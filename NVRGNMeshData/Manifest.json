@@ -1,9 +1,9 @@
 {
   "Format": "NVRGN-Manifest",
   "Version": 3,
-  "Updated": "2026-12-29T16:20:47Z",
+  "Updated": "2026-12-29T18:22:31Z",
   "Whitelist": {
-    "Revision": "b3ffb76e1376907d",
+    "Revision": "51e271c5cfb36712",
     "Meshes": 14
   },
   "Blacklist": {
